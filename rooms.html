@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rooms — Aurora Grand Hotel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <div>Private transfers · Signature breakfast · 24/7 concierge</div>
+      <div class="topbar-links">
+        <a href="booking.html">Book now</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin-dashboard.html">Admin</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <div class="logo-mark">A</div>
+        <div>Aurora Grand</div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="dining.html">Dining</a>
+        <a href="wellness.html">Wellness</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="icon-btn" href="admin-login.html" aria-label="Admin">⌘</a>
+        <a class="btn btn-primary" href="booking.html">Reserve</a>
+      </div>
+    </div>
+  </header>
+
+  
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-banner rooms">
+        <div class="content">
+          <div class="eyebrow">Rooms & Suites</div>
+          <h1>Rooms that look quiet and expensive.</h1>
+          <p>Choose between business-precise rooms, larger premium kings, terrace suites and full penthouse-level stays. Filter them here, then connect this catalog to live availability later.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container story-grid">
+      <aside class="lead-card card">
+        <h2 style="margin:0 0 14px;font-family:'Playfair Display',Georgia,serif;font-size:42px">Filter your stay</h2>
+        <div class="field">
+          <label>Search</label>
+          <input type="search" placeholder="Search by room or feature" data-room-search>
+        </div>
+        <div class="field">
+          <label>Room type</label>
+          <select data-room-type>
+            <option value="all">All room types</option>
+            <option value="suite">Suite</option>
+            <option value="king">King</option>
+            <option value="twin">Twin</option>
+            <option value="penthouse">Penthouse</option>
+            <option value="business">Business</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Max budget</label>
+          <input type="range" min="180" max="850" value="850" data-room-budget>
+          <div class="mini-note" data-room-budget-val>Up to $850</div>
+        </div>
+        <div class="divider"></div>
+        <div class="mini-note">When we add the server, these filters can work against a real database, room stock and date availability.</div>
+      </aside>
+
+      <div>
+        <div class="section-header">
+          <div>
+            <h2>Available categories</h2>
+            <p data-room-count>0 room styles</p>
+          </div>
+        </div>
+        <div class="room-grid" data-rooms-grid></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:10px">
+          <div class="logo-mark">A</div>
+          <div>Aurora Grand</div>
+        </div>
+        <p>Luxury hotel concept website designed as a portfolio-level project. It already includes room presentation, gallery, booking flow and an admin-style dashboard ready to be upgraded into a real server project.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="rooms.html">Rooms</a><br>
+        <a href="dining.html">Dining</a><br>
+        <a href="wellness.html">Wellness</a><br>
+        <a href="gallery.html">Gallery</a>
+      </div>
+      <div>
+        <h4>Hotel</h4>
+        <a href="booking.html">Booking</a><br>
+        <a href="contact.html">Contact</a><br>
+        <a href="admin-login.html">Admin login</a><br>
+        <a href="admin-dashboard.html">Dashboard</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>+7 777 555 10 10<br>concierge@auroragrand.demo<br>Almaty, Abay Avenue 120<br>24/7 premium guest service</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="hotel-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

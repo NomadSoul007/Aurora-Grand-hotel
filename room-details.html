@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Room Details — Aurora Grand Hotel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <div>Private transfers · Signature breakfast · 24/7 concierge</div>
+      <div class="topbar-links">
+        <a href="booking.html">Book now</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin-dashboard.html">Admin</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <div class="logo-mark">A</div>
+        <div>Aurora Grand</div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="dining.html">Dining</a>
+        <a href="wellness.html">Wellness</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="icon-btn" href="admin-login.html" aria-label="Admin">⌘</a>
+        <a class="btn btn-primary" href="booking.html">Reserve</a>
+      </div>
+    </div>
+  </header>
+
+  
+<main>
+  <section class="section" style="padding-top:34px">
+    <div class="container room-detail-grid" data-room-detail-root></div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>You may also like</h2>
+          <p>Related room suggestions to make the browsing flow feel like a real booking site.</p>
+        </div>
+      </div>
+      <div class="room-grid" data-related-rooms></div>
+    </div>
+  </section>
+</main>
+
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:10px">
+          <div class="logo-mark">A</div>
+          <div>Aurora Grand</div>
+        </div>
+        <p>Luxury hotel concept website designed as a portfolio-level project. It already includes room presentation, gallery, booking flow and an admin-style dashboard ready to be upgraded into a real server project.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="rooms.html">Rooms</a><br>
+        <a href="dining.html">Dining</a><br>
+        <a href="wellness.html">Wellness</a><br>
+        <a href="gallery.html">Gallery</a>
+      </div>
+      <div>
+        <h4>Hotel</h4>
+        <a href="booking.html">Booking</a><br>
+        <a href="contact.html">Contact</a><br>
+        <a href="admin-login.html">Admin login</a><br>
+        <a href="admin-dashboard.html">Dashboard</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>+7 777 555 10 10<br>concierge@auroragrand.demo<br>Almaty, Abay Avenue 120<br>24/7 premium guest service</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="hotel-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

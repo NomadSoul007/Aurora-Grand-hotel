@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurora Grand Hotel — Luxury Hotel Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <div>Private transfers · Signature breakfast · 24/7 concierge</div>
+      <div class="topbar-links">
+        <a href="booking.html">Book now</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin-dashboard.html">Admin</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <div class="logo-mark">A</div>
+        <div>Aurora Grand</div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="dining.html">Dining</a>
+        <a href="wellness.html">Wellness</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="icon-btn" href="admin-login.html" aria-label="Admin">⌘</a>
+        <a class="btn btn-primary" href="booking.html">Reserve</a>
+      </div>
+    </div>
+  </header>
+
+  
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-main">
+        <div class="hero-content">
+          <div class="eyebrow">City luxury hotel · design-first concept</div>
+          <h1>Stay where the city becomes quiet.</h1>
+          <p>A premium hotel website with serious visual weight: cinematic homepage, room inventory, gallery, restaurant and wellness pages, booking flow and an admin-style reservation dashboard ready for a real backend later.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="booking.html">Book your stay</a>
+            <a class="btn btn-secondary" href="rooms.html">Explore rooms</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-side">
+        <article class="hero-side-card">
+          <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1400&q=80" alt="Luxury room">
+          <div class="overlay"></div>
+          <div class="copy">
+            <h3>Refined room design</h3>
+            <p>Warm gold lighting, sharp materials and a premium sleep-first layout.</p>
+            <a class="btn btn-secondary" href="rooms.html">View rooms</a>
+          </div>
+        </article>
+        <article class="hero-side-card">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=80" alt="Hotel dining">
+          <div class="overlay"></div>
+          <div class="copy">
+            <h3>Private dining experience</h3>
+            <p>Restaurant and lounge areas with a strong evening identity.</p>
+            <a class="btn btn-secondary" href="dining.html">Open dining</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="quick-book">
+    <div class="container">
+      <div class="booking-panel">
+        <div class="field">
+          <label>Check in</label>
+          <input type="date">
+        </div>
+        <div class="field">
+          <label>Check out</label>
+          <input type="date">
+        </div>
+        <div class="field">
+          <label>Guests</label>
+          <select>
+            <option>1 guest</option>
+            <option>2 guests</option>
+            <option>3 guests</option>
+            <option>4 guests</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Room style</label>
+          <select>
+            <option>Any room</option>
+            <option>Suite</option>
+            <option>King</option>
+            <option>Penthouse</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Rate</label>
+          <select>
+            <option>Best flexible</option>
+            <option>Breakfast included</option>
+            <option>Weekend escape</option>
+          </select>
+        </div>
+        <a class="btn btn-primary" href="booking.html">Check availability</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Featured stays</h2>
+          <p>Not just room cards. This is laid out like a real luxury hotel front-end that can later connect to a real availability system, reservation engine and admin approval flow.</p>
+        </div>
+        <div class="chips">
+          <span class="chip">Luxury front-end</span>
+          <span class="chip">Booking flow</span>
+          <span class="chip">Admin-ready</span>
+        </div>
+      </div>
+      <div class="room-grid" data-featured-rooms></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container stats-grid">
+      <article class="stats-card">
+        <div class="eyebrow">01</div>
+        <h3>8 pages total</h3>
+        <p>Home, rooms, room details, dining, wellness, gallery, booking, contact and admin pages.</p>
+      </article>
+      <article class="stats-card">
+        <div class="eyebrow">02</div>
+        <h3>Reservation logic</h3>
+        <p>Bookings are already captured and shown inside the admin dashboard using localStorage.</p>
+      </article>
+      <article class="stats-card">
+        <div class="eyebrow">03</div>
+        <h3>Ready for server</h3>
+        <p>The next step is replacing localStorage with Node.js, Express and a real database.</p>
+      </article>
+      <article class="stats-card">
+        <div class="eyebrow">04</div>
+        <h3>Premium visual level</h3>
+        <p>Serious typography, real spacing, restrained luxury palette and cinematic imagery.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container story-grid">
+      <article class="story-copy card">
+        <div class="eyebrow">Why this project matters</div>
+        <h2 style="margin-top:16px">This is the right kind of full-stack base.</h2>
+        <p class="lead">Hotel websites are one of the best project types for stepping into real backend work. They naturally need room data, booking forms, date logic, admin approvals, email notifications and eventually payment integration.</p>
+        <p class="lead">So this site is not random decoration. It is a clean foundation for the next stage where we add Node.js, route handlers, a booking database and an actual admin system.</p>
+        <a class="btn btn-primary" href="admin-dashboard.html">View admin demo</a>
+      </article>
+      <article class="story-image"></article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Spaces across the hotel</h2>
+          <p>Gallery-style content blocks help the whole site feel like a real premium brand, not a template.</p>
+        </div>
+      </div>
+      <div class="gallery-grid" data-home-gallery></div>
+    </div>
+  </section>
+</main>
+
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:10px">
+          <div class="logo-mark">A</div>
+          <div>Aurora Grand</div>
+        </div>
+        <p>Luxury hotel concept website designed as a portfolio-level project. It already includes room presentation, gallery, booking flow and an admin-style dashboard ready to be upgraded into a real server project.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="rooms.html">Rooms</a><br>
+        <a href="dining.html">Dining</a><br>
+        <a href="wellness.html">Wellness</a><br>
+        <a href="gallery.html">Gallery</a>
+      </div>
+      <div>
+        <h4>Hotel</h4>
+        <a href="booking.html">Booking</a><br>
+        <a href="contact.html">Contact</a><br>
+        <a href="admin-login.html">Admin login</a><br>
+        <a href="admin-dashboard.html">Dashboard</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>+7 777 555 10 10<br>concierge@auroragrand.demo<br>Almaty, Abay Avenue 120<br>24/7 premium guest service</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="hotel-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
